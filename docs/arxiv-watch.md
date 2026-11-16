@@ -174,3 +174,13 @@ then delete the line here. Out-of-scope lines are deleted without action.
 - [2026-11-01] [LegoEnv: Self-Evolving Agentic Environments via Modular Recombination](https://arxiv.org/abs/2611.01834) `arXiv:2611.01834`
 - [2026-10-31] [Spotting the Artificial: Dialogic Humor Improvisation in Humans and LLMs](https://arxiv.org/abs/2611.00492) `arXiv:2611.00492`
 - [2026-10-22] [Aegis OS: A Transactional Multi-Tenant Operating System Runtime for Eliminating Authorization Fatigue in Autonomous Coding Agents](https://arxiv.org/abs/2611.08516) `arXiv:2611.08516`
+
+## 2026-11-16 (auto)
+
+- [2026-11-13] [HerAgent: A Block-Level Checkpointing Harness for Coding-Agent Environment Setup](https://arxiv.org/abs/2611.18443) `arXiv:2611.18443`
+- [2026-11-10] [A New Framework for Quantum Reinforcement Learning](https://arxiv.org/abs/2611.14731) `arXiv:2611.14731`
+- [2026-11-10] [DynamAuction: A Reinforcement Learning Environment for Repeated Auctions with Dynamic Value](https://arxiv.org/abs/2611.14000) `arXiv:2611.14000`
+- [2026-11-09] [A Modular Perspective for Modeling MARL Systems](https://arxiv.org/abs/2611.12314) `arXiv:2611.12314`
+- [2026-11-08] [How to "train" a surgeon? Benchmarking generalist agents in surgical scene understanding](https://arxiv.org/abs/2611.11437) `arXiv:2611.11437`
+- [2026-11-08] [CHANNELS4WORLD: An Environment-Scale Dataset for Wireless Foundation Models](https://arxiv.org/abs/2611.11428) `arXiv:2611.11428`
+- [2026-11-04] [Welfare Regard in Multi-Agent Systems](https://arxiv.org/abs/2611.10017) `arXiv:2611.10017`
