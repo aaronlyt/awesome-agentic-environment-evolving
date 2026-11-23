@@ -184,3 +184,20 @@ then delete the line here. Out-of-scope lines are deleted without action.
 - [2026-11-08] [How to "train" a surgeon? Benchmarking generalist agents in surgical scene understanding](https://arxiv.org/abs/2611.11437) `arXiv:2611.11437`
 - [2026-11-08] [CHANNELS4WORLD: An Environment-Scale Dataset for Wireless Foundation Models](https://arxiv.org/abs/2611.11428) `arXiv:2611.11428`
 - [2026-11-04] [Welfare Regard in Multi-Agent Systems](https://arxiv.org/abs/2611.10017) `arXiv:2611.10017`
+
+## 2026-11-23 (auto)
+
+- [2026-11-19] [ProbeAgent: Principled Diagnosis of Agent Failures in Verifiable Environments](https://arxiv.org/abs/2611.26897) `arXiv:2611.26897`
+- [2026-11-19] [A closed-loop agentic research environment for MRI development within Siemens IDEA platform](https://arxiv.org/abs/2611.25726) `arXiv:2611.25726`
+- [2026-11-18] [PsyWorld: Profile-Conditioned World Modeling for Human Behavior Prediction](https://arxiv.org/abs/2611.24999) `arXiv:2611.24999`
+- [2026-11-18] [Does the Action Matter? Probing Action-Conditioned Semantic Forecasting as a World Model for Autonomous Driving](https://arxiv.org/abs/2611.24840) `arXiv:2611.24840`
+- [2026-11-17] [Stability Does Not Mirror Plasticity: A Module-Level View of Declarative and Procedural Learning in Transformers](https://arxiv.org/abs/2611.23427) `arXiv:2611.23427`
+- [2026-11-17] [Verifying Agents in Rubric-Graded Environments](https://arxiv.org/abs/2611.22841) `arXiv:2611.22841`
+- [2026-11-17] [CrossEnv: Synthesizing Verifiable Cross-Environment Tasks for Long-Horizon Agent Training](https://arxiv.org/abs/2611.22777) `arXiv:2611.22777`
+- [2026-11-16] [Controllable Chains of Thought Can Reveal Less, Even Without Evasion Training](https://arxiv.org/abs/2611.21799) `arXiv:2611.21799`
+- [2026-11-16] [LynnReal-Hand: Unlocking World Interaction with Hand Control](https://arxiv.org/abs/2611.21479) `arXiv:2611.21479`
+- [2026-11-16] [From Repositories to Training Environments: Scaling Long-Horizon Coding Agents with Environment Evolution Loop](https://arxiv.org/abs/2611.21152) `arXiv:2611.21152`
+- [2026-11-16] [Sage S2.1 Flash Technical Report](https://arxiv.org/abs/2611.21072) `arXiv:2611.21072`
+- [2026-11-16] [Navital Gym: Rule-Graded Agent Environments for Indian Workflows](https://arxiv.org/abs/2611.20924) `arXiv:2611.20924`
+- [2026-11-16] [Learning Design Taste through Verifiable Synthetic Environments and Agentic Reinforcement Learning](https://arxiv.org/abs/2611.20612) `arXiv:2611.20612`
+- [2026-11-15] [Interactive Structured Environment Scaling for Large Language Model Agentic Reasoning](https://arxiv.org/abs/2611.19871) `arXiv:2611.19871`
