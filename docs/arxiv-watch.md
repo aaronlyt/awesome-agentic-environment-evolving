@@ -201,3 +201,17 @@ then delete the line here. Out-of-scope lines are deleted without action.
 - [2026-11-16] [Navital Gym: Rule-Graded Agent Environments for Indian Workflows](https://arxiv.org/abs/2611.20924) `arXiv:2611.20924`
 - [2026-11-16] [Learning Design Taste through Verifiable Synthetic Environments and Agentic Reinforcement Learning](https://arxiv.org/abs/2611.20612) `arXiv:2611.20612`
 - [2026-11-15] [Interactive Structured Environment Scaling for Large Language Model Agentic Reasoning](https://arxiv.org/abs/2611.19871) `arXiv:2611.19871`
+
+## 2026-11-30 (auto)
+
+- [2026-11-27] [What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement](https://arxiv.org/abs/2611.37168) `arXiv:2611.37168`
+- [2026-11-26] [Candidate-Set Sensitivity of Proximal Pessimistic Policy Selection](https://arxiv.org/abs/2611.36443) `arXiv:2611.36443`
+- [2026-11-26] [Playing Against a Partially-Known Opponent](https://arxiv.org/abs/2611.36347) `arXiv:2611.36347`
+- [2026-11-26] [AgriGym: Benchmarking Evidence-Grounded Tool-Use in Multimodal Agents for Agricultural Consultations](https://arxiv.org/abs/2611.36217) `arXiv:2611.36217`
+- [2026-11-26] [Bayesian Evidence Fusion for Uncertainty Quantification of AI Agents](https://arxiv.org/abs/2611.35777) `arXiv:2611.35777`
+- [2026-11-25] [Vehicle-Dynamics-Aware Motion Planning for Pothole-Hazard Mitigation](https://arxiv.org/abs/2611.35065) `arXiv:2611.35065`
+- [2026-11-25] [Strategic and Robust Task Allocation for Combat Objectives in Adversarial Multi-Agent Environments](https://arxiv.org/abs/2611.34158) `arXiv:2611.34158`
+- [2026-11-24] [GREMLIN: Generating Random Environments for Meta-Learning with Interacting Networks](https://arxiv.org/abs/2611.33101) `arXiv:2611.33101`
+- [2026-11-23] [AxE: Benchmarking Agent-Environment Generalization of Video World Models via Grounded Events](https://arxiv.org/abs/2611.30120) `arXiv:2611.30120`
+- [2026-11-23] [HERO: Hierarchical Region-Aware Reinforcement Learning for Autonomous Exploration](https://arxiv.org/abs/2611.30072) `arXiv:2611.30072`
+- [2026-11-22] [On Adaptive Step Sizes for Eligibility Traces in Deep Reinforcement Learning](https://arxiv.org/abs/2611.29178) `arXiv:2611.29178`
