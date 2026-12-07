@@ -215,3 +215,14 @@ then delete the line here. Out-of-scope lines are deleted without action.
 - [2026-11-23] [AxE: Benchmarking Agent-Environment Generalization of Video World Models via Grounded Events](https://arxiv.org/abs/2611.30120) `arXiv:2611.30120`
 - [2026-11-23] [HERO: Hierarchical Region-Aware Reinforcement Learning for Autonomous Exploration](https://arxiv.org/abs/2611.30072) `arXiv:2611.30072`
 - [2026-11-22] [On Adaptive Step Sizes for Eligibility Traces in Deep Reinforcement Learning](https://arxiv.org/abs/2611.29178) `arXiv:2611.29178`
+
+## 2026-12-07 (auto)
+
+- [2026-12-04] [StaDy: Factorizing the World into Static and Dynamic via Likelihood Matching](https://arxiv.org/abs/2612.07632) `arXiv:2612.07632`
+- [2026-12-03] [Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments](https://arxiv.org/abs/2612.06559) `arXiv:2612.06559`
+- [2026-12-03] [Pegasus: Probabilistic Performance Guarantees for On-Demand Provisioning of Service Compositions](https://arxiv.org/abs/2612.06197) `arXiv:2612.06197`
+- [2026-12-02] [AcouSplat: Feed-Forward Acoustic Gaussian Fields for Novel-View Binaural Synthesis](https://arxiv.org/abs/2612.03694) `arXiv:2612.03694`
+- [2026-12-01] [Approaching the Bit Limit: Lossless Latent Compression with Rate-Verifiable Environments](https://arxiv.org/abs/2612.01165) `arXiv:2612.01165`
+- [2026-11-30] [RoMA: VLM as Universal Robot Policy via Environment Scaling](https://arxiv.org/abs/2611.41797) `arXiv:2611.41797`
+- [2026-11-29] [CineCoder: Training Visual Coding Agents via Agentic RL for Consistent Multi-Shot Video Generation](https://arxiv.org/abs/2611.39699) `arXiv:2611.39699`
+- [2026-11-28] [OriGent: Post-Training Hardware Engineering Agents through Scalable Environment Synthesis](https://arxiv.org/abs/2611.38637) `arXiv:2611.38637`
